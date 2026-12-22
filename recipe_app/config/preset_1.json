@@ -1,0 +1,186 @@
+{
+  "preset_name": "Preset 1",
+  "phase_count": 20,
+  "phases": [
+    {
+      "pwm_freq_hz": 1000,
+      "pwm_duty": 10,
+      "step_atten": 80,
+      "on_time_ms": 100,
+      "off_time_ms": 50,
+      "peltier_on": true,
+      "pump_on": true
+    },
+    {
+      "pwm_freq_hz": 10000,
+      "pwm_duty": 25,
+      "step_atten": 90,
+      "on_time_ms": 200,
+      "off_time_ms": 100,
+      "peltier_on": false,
+      "pump_on": true
+    },
+    {
+      "pwm_freq_hz": 15000,
+      "pwm_duty": 50,
+      "step_atten": 100,
+      "on_time_ms": 350,
+      "off_time_ms": 150,
+      "peltier_on": true,
+      "pump_on": true
+    },
+    {
+      "pwm_freq_hz": 100000,
+      "pwm_duty": 77,
+      "step_atten": 110,
+      "on_time_ms": 50,
+      "off_time_ms": 50,
+      "peltier_on": false,
+      "pump_on": false
+    },
+    {
+      "pwm_freq_hz": 15000,
+      "pwm_duty": 10,
+      "step_atten": 67,
+      "on_time_ms": 100,
+      "off_time_ms": 50,
+      "peltier_on": false,
+      "pump_on": true
+    },
+    {
+      "pwm_freq_hz": 15000,
+      "pwm_duty": 10,
+      "step_atten": 68,
+      "on_time_ms": 100,
+      "off_time_ms": 50,
+      "peltier_on": false,
+      "pump_on": true
+    },
+    {
+      "pwm_freq_hz": 15000,
+      "pwm_duty": 10,
+      "step_atten": 80,
+      "on_time_ms": 100,
+      "off_time_ms": 50,
+      "peltier_on": true,
+      "pump_on": false
+    },
+    {
+      "pwm_freq_hz": 15000,
+      "pwm_duty": 10,
+      "step_atten": 80,
+      "on_time_ms": 100,
+      "off_time_ms": 50,
+      "peltier_on": false,
+      "pump_on": true
+    },
+    {
+      "pwm_freq_hz": 14999,
+      "pwm_duty": 10,
+      "step_atten": 80,
+      "on_time_ms": 100,
+      "off_time_ms": 170,
+      "peltier_on": false,
+      "pump_on": true
+    },
+    {
+      "pwm_freq_hz": 15001,
+      "pwm_duty": 20,
+      "step_atten": 100,
+      "on_time_ms": 100,
+      "off_time_ms": 60,
+      "peltier_on": true,
+      "pump_on": false
+    },
+    {
+      "pwm_freq_hz": 14999,
+      "pwm_duty": 30,
+      "step_atten": 120,
+      "on_time_ms": 150,
+      "off_time_ms": 100,
+      "peltier_on": false,
+      "pump_on": true
+    },
+    {
+      "pwm_freq_hz": 15001,
+      "pwm_duty": 40,
+      "step_atten": 13,
+      "on_time_ms": 200,
+      "off_time_ms": 200,
+      "peltier_on": true,
+      "pump_on": false
+    },
+    {
+      "pwm_freq_hz": 14992,
+      "pwm_duty": 10,
+      "step_atten": 80,
+      "on_time_ms": 100,
+      "off_time_ms": 50,
+      "peltier_on": false,
+      "pump_on": true
+    },
+    {
+      "pwm_freq_hz": 14995,
+      "pwm_duty": 4,
+      "step_atten": 80,
+      "on_time_ms": 100,
+      "off_time_ms": 50,
+      "peltier_on": false,
+      "pump_on": true
+    },
+    {
+      "pwm_freq_hz": 15000,
+      "pwm_duty": 10,
+      "step_atten": 80,
+      "on_time_ms": 100,
+      "off_time_ms": 50,
+      "peltier_on": false,
+      "pump_on": true
+    },
+    {
+      "pwm_freq_hz": 15000,
+      "pwm_duty": 10,
+      "step_atten": 80,
+      "on_time_ms": 100,
+      "off_time_ms": 50,
+      "peltier_on": false,
+      "pump_on": true
+    },
+    {
+      "pwm_freq_hz": 15000,
+      "pwm_duty": 10,
+      "step_atten": 80,
+      "on_time_ms": 100,
+      "off_time_ms": 50,
+      "peltier_on": true,
+      "pump_on": false
+    },
+    {
+      "pwm_freq_hz": 15000,
+      "pwm_duty": 10,
+      "step_atten": 80,
+      "on_time_ms": 100,
+      "off_time_ms": 50,
+      "peltier_on": false,
+      "pump_on": true
+    },
+    {
+      "pwm_freq_hz": 15000,
+      "pwm_duty": 10,
+      "step_atten": 80,
+      "on_time_ms": 100,
+      "off_time_ms": 50,
+      "peltier_on": false,
+      "pump_on": true
+    },
+    {
+      "pwm_freq_hz": 15005,
+      "pwm_duty": 15,
+      "step_atten": 88,
+      "on_time_ms": 180,
+      "off_time_ms": 140,
+      "peltier_on": true,
+      "pump_on": false
+    }
+  ]
+}
